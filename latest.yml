@@ -1,8 +1,8 @@
-version: 1.16.0
+version: 1.17.0
 files:
-  - url: SJstudio-Setup-1.16.0.exe
-    sha512: YXOnfw+JGjYMqMz323lOe2N24ltgsTJt86au7kgcCd6iIV7HlnjiVUqa6tgS1Jgqwk1Q9I3fTysRPHNDgAeZUQ==
-    size: 86610107
-path: SJstudio-Setup-1.16.0.exe
-sha512: YXOnfw+JGjYMqMz323lOe2N24ltgsTJt86au7kgcCd6iIV7HlnjiVUqa6tgS1Jgqwk1Q9I3fTysRPHNDgAeZUQ==
-releaseDate: '2026-12-23T10:37:37.000Z'
+  - url: SJstudio-Setup-1.17.0.exe
+    sha512: q31LDa0pvDSft6jxBrgrfeWhV+FkrvBzI803aEvc8C3iKhwGGT61lHTc75+hyxtR3DfpQI5W9pnDT+pTCocT9Q==
+    size: 86632517
+path: SJstudio-Setup-1.17.0.exe
+sha512: q31LDa0pvDSft6jxBrgrfeWhV+FkrvBzI803aEvc8C3iKhwGGT61lHTc75+hyxtR3DfpQI5W9pnDT+pTCocT9Q==
+releaseDate: '2026-12-23T13:01:57.000Z'
